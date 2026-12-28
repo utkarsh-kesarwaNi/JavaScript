@@ -1,0 +1,115 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: #0f172a;
+  color: white;
+  font-family: sans-serif;
+}
+
+#wrapper {
+  width: min(100%, 440px);
+  padding: 28px;
+  border-radius: 16px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  display: grid;
+  gap: 14px;
+}
+
+#wrapper h1 {
+  font-size: 1.5rem;
+}
+
+#wrapper > p {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+}
+
+.form {
+  display: grid;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.form label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.guessField {
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: 10px;
+  border: 1px solid #475569;
+  background: #0f172a;
+  color: #f8fafc;
+  font-size: 1rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.guessField:focus {
+  outline: 2px solid #38bdf8;
+  outline-offset: 1px;
+}
+
+.guessSubmit,
+.newGameBtn {
+  padding: 11px 16px;
+  border: 0;
+  border-radius: 10px;
+  background: #38bdf8;
+  color: #0f172a;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.guessSubmit:hover:not(:disabled),
+.newGameBtn:hover {
+  background: cyan;
+}
+
+.guessSubmit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.resultParas {
+  margin-top: 6px;
+  padding-top: 14px;
+  border-top: 1px solid #334155;
+  display: grid;
+  gap: 8px;
+  font-size: 0.95rem;
+}
+
+.guessess,
+.lastResult {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: white;
+}
+
+.lowOrHigh {
+  min-height: 1.25em;
+  font-weight: 600;
+  color: yellow;
+}
+
+.newGameBtn {
+  margin-top: 8px;
+  justify-self: start;
+  background: green;
+}
+
+.newGameBtn:hover {
+  background: green;
+}
